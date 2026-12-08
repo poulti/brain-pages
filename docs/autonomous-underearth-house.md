@@ -59,6 +59,7 @@ Secondary source:
 
 ## Heating water
 - Gas is impossible to source naturally -- actually... maybe it could be recycled from the toilets, but not sure it's a good idea to create a dependency on going to sh... to take a warm shower :D
+
 - Electricity based - solar panel and cylinder like in Morocco?
 
 ## Access
