@@ -63,7 +63,7 @@ Secondary source:
 - Electricity based - solar panel and cylinder like in Morocco?
 
 ## Access
-- A small space from the stairs/ladder, to clean shoes and remove coats or others things that could be wet/contaminated.
+- A small space from the stairs/ladder, to clean shoes and remove coats or others things that could be wet or contaminated.
 
 ## Oxygen/CO2 levels + emergency alarm?
 For O2, in a submarine, they have these mechanism:
