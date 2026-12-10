@@ -64,6 +64,7 @@ Secondary source:
 
 ## Access
 - A small space from the stairs/ladder, to clean shoes and remove coats or others things that could be wet or contaminated.
+- Might need a double door system then, so the inside is never openly in contact with the outside? And maybe even a vent/something to suck/renew/filter the air before opening the inside? (eg. gas outside scenario)
 
 ## Oxygen/CO2 levels + emergency alarm?
 For O2, in a submarine, they have these mechanism:
