@@ -34,7 +34,7 @@ Overall, probably easier to have a prefab pod that is built for underground cond
 - Water turbine from river - from youtube video, this was enough to power the pump to send clear water to the house/shed, but not to power the whole house. And if the river dries out from global warming, kills that's a SPOF.
 - Wind turbine: even worse in term of attack surface - maybe could be folded too though (like in Fallout for the hidden brotherhood camp)
 - Also would need sufficient batteries to last a number of hours considering the inconsistent generation - actually would need to cover the night maybe even more than a day because of no sun or lack of wind.
-- Would benefit from a manual generation too
+- Would benefit from a manual generation too in case there is no wind or sun
 
 ## Water production
 Primary source:
