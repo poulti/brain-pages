@@ -39,7 +39,7 @@ Overall, probably easier to have a prefab pod that is built for underground cond
 ## Water production
 Primary source:
 - Filter river/mountain water, if nearby - potentially drinkable?
-- Collect water from a well / groundwater?
+- Collect water from a well / groundwater with a pump and filter?
 
 Secondary source:
 - Recycle grey water
