@@ -22,6 +22,7 @@ Overall, probably easier to have a prefab pod that is built for underground cond
 
 ## Waterproof/damp proof
 - Maybe a container type, like the garden house (good heat isolation and watertight).
+- The outside still need to be isolated from the soil to avoid corrosion
 - Just in case, could benefit from having a water pumping (out) system, if water would get in? Electricity needs to be designed so it doesn't trip though.
 
 ## Ventilation + filtration system
