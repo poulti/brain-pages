@@ -30,6 +30,7 @@ Overall, probably easier to have a prefab pod that is built for underground cond
 - Also needs HVAC with filters to purify / renew the air (CO2 out, O2 in) and while at it, be hazard proof: Chemical, Biological, Radiological, and Nuclear (CBRN) threats prevention. Look for bunker ventilation HVAC with filters.
 
 # Primary input and output
+
 ## Electricity generation
 - Solar panels, would take a large area on the surface, giving exposure/weakness. Maybe could be deployed in the morning and packed/closed in the evening?
 - Water turbine from river - from a youtube video, this was enough to power the pump to send clear water to the house/shed, but not to power the whole house. And if the river dries out from global warming, kills that's a SPOF.
