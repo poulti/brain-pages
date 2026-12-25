@@ -29,6 +29,7 @@ Overall, probably easier to have a prefab pod that is built for underground cond
 - Heat pump for warming or cooling (and drying?)
 - Also needs HVAC with filters to purify / renew the air (CO2 out, O2 in) and while at it, be hazard proof: Chemical, Biological, Radiological, and Nuclear (CBRN) threats prevention. Look for bunker ventilation HVAC with filters.
 
+
 # Primary input and output
 
 ## Electricity generation
