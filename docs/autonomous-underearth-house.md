@@ -59,7 +59,7 @@ Secondary source:
     - Sounds too limited while the whole room would have more need than one toilet.
 
 
-# Secondary 
+# Secondary considerations
 
 ## Heating / cooling 
 - Via the ventilation system - will need an external shed to have the exhausts/external units protected from animals.
