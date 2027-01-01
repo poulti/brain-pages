@@ -68,9 +68,10 @@ Secondary source:
 - Gas is impossible to source naturally -- actually... maybe it could be recycled from the toilets, but not sure it's a good idea to create a dependency on going to sh... to take a warm shower :D
 - Electricity based - solar panel and cylinder like in Morocco?
 
-## Access
+## Access / isolation from outside
 - A small space from the stairs/ladder, to clean shoes and remove coats or others things that could be wet or contaminated.
-- Might need a double door system then, so the inside is never openly in contact with the outside? And maybe even a vent/something to suck/renew/filter the air before opening the inside? (eg. gas outside scenario)
+- Might need a double door system then, so the inside is never openly in contact with the outside? 
+  - And maybe even a vent/something to suck/renew/filter the air before opening the inside? (eg. gas outside scenario)
 
 ## Oxygen/CO2 levels + emergency alarm?
 For O2, in a submarine, they have these mechanism:
